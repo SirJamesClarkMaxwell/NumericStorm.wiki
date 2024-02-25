@@ -13,5 +13,5 @@ List of classes in this module:
 7. Fitter
 8. Fitter Settings
 
-
+List of avaliable modules
 Downhill Simplex
